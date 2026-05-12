@@ -1,0 +1,35 @@
+# build artifacts
+*.o
+*.d
+*.a
+*.so
+dbterm
+
+# user-edited config (suckless idiom: copied from config.def.h)
+config.h
+
+# editor / tool noise
+*.swp
+*.swo
+*~
+.#*
+\#*#
+.DS_Store
+
+# debugger / profiler output
+core
+core.*
+vgcore.*
+*.gcda
+*.gcno
+*.gcov
+perf.data
+perf.data.old
+
+# IDE / LSP
+.cache/
+compile_commands.json
+.clangd/
+.ccls-cache/
+.vscode/
+.idea/
